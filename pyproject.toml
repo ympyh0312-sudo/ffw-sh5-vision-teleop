@@ -1,0 +1,22 @@
+[project]
+name = "ffw-sh5"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "yanghee", email = "ympyh0312@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "mediapipe>=1.2.3",
+    "mink>=1.4.0",
+    "mujoco>=4.0.1",
+    "opencv-python>=5.1.0.95",
+]
+
+[project.scripts]
+ffw-sh5 = "ffw_sh5:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"

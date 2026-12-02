@@ -1,0 +1,19 @@
+# uv / Python
+.venv/
+__pycache__/
+*.pyc
+.python-version
+
+# 외부 저장소 (원본 ai_worker는 레포에 두지 않음)
+ai_worker/
+
+# 편집기 캐시 (VS Code 자동완성 DB 등)
+.vscode/
+.idea/
+
+# 실행 산출물
+*.csv
+*.mp4
+outputs/
+logs/
+runs/
