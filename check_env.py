@@ -92,7 +92,7 @@ def main() -> int:
     }
 
     failed = [name for name, ok in results.items() if not ok]
-    print("=" * 20)
+    print("=" * 15)
     if failed:
         print(f"실패 항목: {', '.join(failed)}")
         return 1
